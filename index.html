@@ -298,11 +298,11 @@ footer a{font-weight:700}
       <h1><span class="l1">卒業までに、</span><span class="l2">アプリを<em>30</em>個。</span></h1>
       <p class="lead">iPhoneとMacのアプリを、ひとりで考えて、作って、出しています。</p>
       <div class="stats">
-        <div class="stat"><span class="num" data-count="released">8</span><span class="den">/30</span><span class="lbl">リリースしたアプリ</span></div>
+        <div class="stat"><span class="num" data-count="released">10</span><span class="den">/30</span><span class="lbl">リリースしたアプリ</span></div>
         <div class="stat"><span class="num" data-count="days">137</span><span class="den">日</span><span class="lbl">卒業まで</span></div>
       </div>
-      <div class="progress" id="progress" style="--p:.27" aria-label="30個チャレンジの進み具合">
-        <div class="meter"><span class="pct" id="pct">27%</span><div class="track"><div class="fill" id="fill"></div></div></div>
+      <div class="progress" id="progress" style="--p:.33" aria-label="30個チャレンジの進み具合">
+        <div class="meter"><span class="pct" id="pct">33%</span><div class="track"><div class="fill" id="fill"></div></div></div>
         <div class="cap"><span>START</span><span>30個</span></div>
       </div>
       <div class="cta">
@@ -311,7 +311,7 @@ footer a{font-weight:700}
       </div>
     </div>
     <div class="hero-visual">
-      <span class="ghost-num" id="ghostNum" aria-hidden="true">#08</span>
+      <span class="ghost-num" id="ghostNum" aria-hidden="true">#11</span>
       <p class="bubble" id="bubble" aria-live="polite">来てくれて、ありがとう。</p>
       <div class="particles" id="particles" aria-hidden="true"></div>
       <div class="ghost-stage">
@@ -378,7 +378,7 @@ footer a{font-weight:700}
     </div>
     <div class="board" id="board" aria-label="30個チャレンジの進み具合"></div>
     <div class="cstats">
-      <div class="cstat"><b id="c-left">22個</b><span>残りのアプリ</span></div>
+      <div class="cstat"><b id="c-left">20個</b><span>残りのアプリ</span></div>
       <div class="cstat"><b id="c-days">136日</b><span>3月31日まで</span></div>
       <div class="cstat"><b id="c-pace">6.2日</b><span>1個あたりに使える日数</span></div>
     </div>
@@ -405,7 +405,7 @@ footer a{font-weight:700}
   <div class="wrap">
     <span>© 2026 SUBARU MAEKAWA</span>
     <span>お問い合わせ：subaru12apps@gmail.com</span>
-    <span>アプリの情報は2026年11月時点のものです</span>
+    <span>アプリの情報は2026年12月時点のものです</span>
   </div>
 </footer>
 
@@ -443,24 +443,34 @@ const APPS = [
     color:"#0B0D12", deep:"#1C1F27", accent:"#FF9500",
     points:["疑問を一文書くだけで、捜査が始まる","答えは「結論・捜査報告書・証拠」の形で残す","証拠がないと解決にできない。根拠つきの辞書になる","外部のAIへの依頼文をコピーし、答えを貼り付けて取り込める"] },
   { no:6, id:"facet", name:"ファセット -Facet-", catch:"アイデアを磨く保管庫",
-    desc:"思いついたアイデアを一言で金庫へ。5つの問いに答えるたびに、原石が宝石へ磨かれていきます。",
+    desc:"思いついたアイデアを一言で原石に。5つの問いに答えるたびに、黒いショーケースの中で宝石へ磨かれていきます。",
     platforms:["iPhone","Mac"], url:"https://apps.apple.com/jp/app/id6827763334", cat:"PRODUCTIVITY",
-    color:"#2A2D35", deep:"#1C1E24", accent:"#6F96FF",
-    points:["記録ボタンを押したら一言だけ。整理はあとで","ウィジェット・Siri・アクションボタン、Macはショートカットからも記録","種類の棚と分野の宝石の色で、アイデアを見渡せる","5つの問いに答えるほど原石が宝石に。やると決めたらミチノリへ"] },
+    color:"#0E0E12", deep:"#202028", accent:"#E8B84A",
+    points:["記録は一言だけ。「詳しく書く」なら種類・分野・問いまで最初から書ける","写真やスケッチを、1つのアイデアに4枚まで添えられる","種類の棚と分野の宝石の色で、アイデアを見渡せる","5つの問いに答えるほど原石が宝石に。やると決めたらミチノリへ"] },
   { no:7, id:"giftmate", name:"Giftmate", catch:"誕生日も記念日も、贈り物の準備帳",
-    desc:"贈る日をまとめて登録して、見つけた「いいもの」をストック。準備の進み具合は、ギフトボックスでひと目でわかります。",
+    desc:"贈る日をまとめて登録して、見つけた「いいもの」をストック。準備の進み具合は箱でひと目でわかり、Proなら贈り物をAIに相談できます。",
     platforms:["iPhone"], url:"https://apps.apple.com/jp/app/id6832079556" },
   { no:8, id:"scoremark", name:"SCOREMARK 野球スコアブック", catch:"紙と同じ書き方で、成績は自動で",
-    desc:"1プレーずつタップで記録。打率・OPS・防御率は自動で計算し、A4のPDFにも出力できます。",
+    desc:"1プレーずつタップで記録。打率・OPS・防御率は自動で計算し、A4のPDFにも出力。大会・リーグ戦の記録と英語にも対応しました。",
     platforms:["iPhone","iPad"], url:"https://apps.apple.com/jp/app/id6833164233" },
+  { no:9, id:"genepro", name:"ゲネプロ", catch:"分身が、明日を先に過ごしてみせる",
+    desc:"あなたのクセを写した分身が、立てた予定を本番の前に1日リハーサル。つまずく場面がわかるので、先に直しておけます。",
+    platforms:["iPhone"], url:"https://apps.apple.com/jp/app/id6841790398", cat:"PRODUCTIVITY",
+    color:"#5B50D6", deep:"#4036B0", accent:"#FFFFFF",
+    points:["「あるある場面」の16問で、自分のクセを写した分身が生まれる","質問に答えるだけで、明日の予定ができあがる","分身が予定を先に過ごし、二度寝や出発の遅れなどのつまずきを見せる","夜の答え合わせで、分身がだんだん自分に近づく"] },
+  { no:10, id:"leaguemaker", name:"リーグメーカー", catch:"総当たり戦の試合順と順位を自動で",
+    desc:"チーム数とコート数を入れるだけで、試合順・コート・審判が決まる。参加する人はQRコードからブラウザでも入れて、結果を入れると順位まで自動で出ます。",
+    platforms:["iPhone"], url:"https://apps.apple.com/jp/app/id6844762308", cat:"SPORTS",
+    color:"#0A5FFF", deep:"#0047CC", accent:"#FF9500",
+    points:["チーム数とコート数から、試合順・コート・審判をすぐに決める","QRコードや6桁のコードで共有。アプリがなくてもブラウザで参加できる","結果を入れると、対戦表と順位が全員の画面ですぐ更新","体育の授業や部活、クラスマッチに。ログイン不要"] },
 ];
 
 /* 主力アプリの詳しい紹介 */
 const FEATURED = {
   scoremark:{ cls:"score", cat:"SPORTS", catch:"紙のスコアブックと同じ書き方で、成績は自動で。",
-    points:["1プレーずつボタンで記録。進塁はアプリが提案してくれる","簡易モードなら1プレー最大3タップ。ルールに詳しくなくても記録できる","打率・OPS・防御率などを自動計算。A4のPDFで印刷・提出も","打球方向やコース別の成績、偵察記録、チームでの共有"] },
+    points:["1プレーずつボタンで記録。進塁はアプリが提案してくれる","簡易モードなら1プレー最大3タップ。ルールに詳しくなくても記録できる","打率・OPS・防御率などを自動計算。A4のPDFで印刷・提出も","大会・リーグ戦の記録、チームでの共有。英語と米国式の書き方にも対応"] },
   giftmate:{ cls:"gift", cat:"LIFESTYLE", catch:"プレゼント選びを、「ゼロから考える」から「ストックから選ぶ」へ。",
-    points:["誕生日・記念日・母の日などの行事・お祝いをまとめて登録","見つけた「いいもの」を共有ボタンから保存して、贈る日の候補に","相手に合わせて、45日前・7日前・当日にお知らせ","贈ったもの・もらったものが人ごとに残るので、かぶらない"] },
+    points:["誕生日・記念日・母の日などの行事・お祝いをまとめて登録","見つけた「いいもの」を共有ボタンから保存して、贈る日の候補に","贈ったもの・喜ばれたものが人ごとに残るので、かぶらない","Pro（買い切り）なら、AIへの贈り物の相談・テーマの着せ替え・ウィジェットも"] },
 };
 
 /* 頭の中から行動まで */
