@@ -153,6 +153,8 @@ section.block{padding:88px 0}
 .fcard li::before{background:var(--acc)}
 .fcard .demo{border-radius:18px;padding:16px;display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;background:var(--deep)}
 .fcard .foot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.featured .fcard{display:flex;flex-direction:column}
+.featured .fcard .foot{margin-top:auto}
 .chips{display:flex;gap:6px;flex-wrap:wrap}
 .chip{font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;border:1.5px solid currentColor;line-height:1.6}
 .store{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:999px;font-weight:900;font-size:14px;text-decoration:none;transition:transform .2s}
@@ -207,14 +209,15 @@ section.block{padding:88px 0}
 .filters button{font:inherit;font-weight:900;font-size:14px;padding:8px 18px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
 .filters button[aria-pressed="true"]{background:var(--sky);border-color:var(--sky);color:#fff}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
-.acard{background:var(--card);border:2px solid var(--line);border-radius:var(--radius);padding:22px;display:grid;gap:14px;align-content:start;transition:border-color .2s}
+.acard{background:var(--card);border:2px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column;gap:14px;transition:border-color .2s}
 .acard:hover{border-color:var(--sky)}
 .acard .row{display:flex;gap:14px;align-items:center}
 .acard .no{font-family:var(--font-display);font-size:12px;color:var(--sky)}
 .acard h3{font-size:18px}
 .acard .catch{font-weight:900;font-size:15px;line-height:1.5}
 .acard p.desc{font-size:14px;color:var(--muted);line-height:1.7}
-.acard .foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:auto}
+/* 対応端末とボタンは、文章の長さによらずカードの一番下にそろえる */
+.acard .foot{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin-top:auto;padding-top:4px}
 .acard .chips{color:var(--muted)}
 .acard .store{background:var(--sky);color:#fff;padding:8px 14px;font-size:13px}
 .acard .store.pending{background:transparent;color:var(--muted);border:2px dashed var(--line)}
