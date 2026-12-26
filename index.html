@@ -301,11 +301,11 @@ footer a{font-weight:700}
       <h1><span class="l1">卒業までに、</span><span class="l2">アプリを<em>30</em>個。</span></h1>
       <p class="lead">iPhoneとMacのアプリを、ひとりで考えて、作って、出しています。</p>
       <div class="stats">
-        <div class="stat"><span class="num" data-count="released">10</span><span class="den">/30</span><span class="lbl">リリースしたアプリ</span></div>
+        <div class="stat"><span class="num" data-count="released">12</span><span class="den">/30</span><span class="lbl">リリースしたアプリ</span></div>
         <div class="stat"><span class="num" data-count="days">137</span><span class="den">日</span><span class="lbl">卒業まで</span></div>
       </div>
-      <div class="progress" id="progress" style="--p:.33" aria-label="30個チャレンジの進み具合">
-        <div class="meter"><span class="pct" id="pct">33%</span><div class="track"><div class="fill" id="fill"></div></div></div>
+      <div class="progress" id="progress" style="--p:.4" aria-label="30個チャレンジの進み具合">
+        <div class="meter"><span class="pct" id="pct">40%</span><div class="track"><div class="fill" id="fill"></div></div></div>
         <div class="cap"><span>START</span><span>30個</span></div>
       </div>
       <div class="cta">
@@ -381,7 +381,7 @@ footer a{font-weight:700}
     </div>
     <div class="board" id="board" aria-label="30個チャレンジの進み具合"></div>
     <div class="cstats">
-      <div class="cstat"><b id="c-left">20個</b><span>残りのアプリ</span></div>
+      <div class="cstat"><b id="c-left">18個</b><span>残りのアプリ</span></div>
       <div class="cstat"><b id="c-days">136日</b><span>3月31日まで</span></div>
       <div class="cstat"><b id="c-pace">6.2日</b><span>1個あたりに使える日数</span></div>
     </div>
@@ -466,6 +466,16 @@ const APPS = [
     platforms:["iPhone"], url:"https://apps.apple.com/jp/app/id6844762308", cat:"SPORTS",
     color:"#0A5FFF", deep:"#0047CC", accent:"#FF9500",
     points:["チーム数とコート数から、試合順・コート・審判をすぐに決める","QRコードや6桁のコードで共有。アプリがなくてもブラウザで参加できる","結果を入れると、対戦表と順位が全員の画面ですぐ更新","体育の授業や部活、クラスマッチに。ログイン不要"] },
+  { no:11, id:"kigenban", name:"キゲンバン", catch:"うっかり期限切れを、なくそう",
+    desc:"免許・車検・パスポートなど、数年に一度の更新期限をまとめて見張り。近づいたら通知でお知らせし、更新したら1タップで次の期限へ進みます。",
+    platforms:["iPhone","Mac"], url:"https://apps.apple.com/jp/app/id6849250679", cat:"PRODUCTIVITY",
+    color:"#005ED9", deep:"#0047A6", accent:"#FFFFFF",
+    points:["よくある期限のひな形から選んで、期限日を入れるだけ","半年前・1か月前・1週間前など、知らせてほしい日を期限ごとに選べる","残り日数がひと目でわかる。期限切れは赤で表示","更新したら1タップで、次の期限へ自動で進む"] },
+  { no:12, id:"iryohi", name:"医療費ノート", catch:"医療費控除の準備を、かんたんに",
+    desc:"領収書を撮ると金額や日付を読み取って記録し、家族の医療費を自動で集計。国税庁の「医療費集計フォーム」の形で書き出せます（書き出しは買い切り）。",
+    platforms:["iPhone","Mac"], url:"https://apps.apple.com/jp/app/id6849287828", cat:"FINANCE",
+    color:"#0077D9", deep:"#005BA8", accent:"#FFFFFF",
+    points:["領収書を撮ると、金額・日付・支払先を端末の中で読み取る","控除の基準まであといくらか、控除額の目安がわかる","市販薬や通院の交通費など、マイナポータルに載らない費用もまとめられる","国税庁の集計フォームの列の順で書き出せる"] },
 ];
 
 /* 主力アプリの詳しい紹介 */
